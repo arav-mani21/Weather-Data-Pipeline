@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Miami, FL",
+        "timezone": "America/New_York",
+        "lat": 25.7673,
+        "lon": -80.1921
+    },
+    {
+        "name": "Seattle, WA",
+        "timezone": "America/Los_Angeles",
+        "lat": 47.6052,
+        "lon": -122.3352
+    },
+    {
+        "name": "Phoenix, AZ",
+        "timezone": "America/Denver", 
+        "lat": 33.4514,
+        "lon": -112.0765
+    },
+    {
+        "name": "Minneapolis, MN",
+        "timezone": "America/Chicago", 
+        "lat": 44.9771,
+        "lon": -93.2668
+    },
+    {
+        "name": "San Francisco, CA",
+        "timezone": "America/Los_Angeles",
+        "lat": 37.7862,
+        "lon": -122.4097
+    },
+    {
+        "name": "New Orleans, LA",
+        "timezone": "America/Chicago",
+        "lat": 29.9524,
+        "lon": -90.0724
+    },
+    {
+        "name": "Denver, CO",
+        "timezone": "America/Denver", 
+        "lat": 39.7416,
+        "lon": -104.9899
+    },
+    {
+        "name": "Oklahoma City, OK",
+        "timezone": "America/Chicago", 
+        "lat": 35.4752,
+        "lon": -97.5257
+    },
+    {
+        "name": "Las Vegas, NV",
+        "timezone": "America/Los_Angeles", 
+        "lat": 36.1676,
+        "lon": -115.1403
+    },
+    {
+        "name": "Portland, OR",
+        "timezone": "America/Los_Angeles", 
+        "lat": 45.5172,
+        "lon": -122.6773
+    }
+]

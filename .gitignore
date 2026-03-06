@@ -1,0 +1,19 @@
+# json files to ignore
+data.json
+
+# ignore dbt for now
+dbt_core_weather_data/
+
+# ignore logs
+logs/
+*.log
+
+# ignore project_outline.md
+project_outline.md
+
+# ignore .venv and .env
+.venv/
+.env
+
+# ignore pycache
+__pycache__/
