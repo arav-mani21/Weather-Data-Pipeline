@@ -23,7 +23,9 @@ data_pipeline
 └── src
 ```
 ```airflow/```: Contains files pertaining to running the Docker container with the Airflow instance
+
 ```postgres```: Contains files pertaining to running the Docker container with the PostgreSQL database instance
+
 ```src/```: Contains python scripts that execute the data pipeline
 
 ## Setup and Installation
