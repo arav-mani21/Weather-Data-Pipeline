@@ -33,10 +33,7 @@ data_pipeline
 - Docker engine
 ### Installation Steps
 1. Navigate to ```src/``` and create an empty .env file. Populate ```.env``` with the following environment variables:
-    - The OpenWeather One Call API endpoint. You can copy-paste the endpoint from [here](https://api.openweathermap.org/data/3.0/onecall) and have it assigned to ```API_ENDPOINT```
     - Your OpenWeather One Call API key, assigned to ```API_KEY```
-    - The name of the host with your PostgreSQL database, which in this case is ```weather-db``` and assigned to ```POSTGRES_HOST```
-    - The name of your PostgreSQL database, which in this case is ```weather_data``` and assigned to ```POSTGRES_DB```
     - A username to login to your database instance, assigned to ```POSTGRES_USER```
     - An associated password to login to your database instance, assigned to ```POSTGRES_PW```
 2. Run the ```setup.sh``` script. This script will:
